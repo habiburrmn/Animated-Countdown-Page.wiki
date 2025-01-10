@@ -8,4 +8,3 @@
 * **HTML:** For the page structure.
 * **CSS:** For styling and animations.
 * **JavaScript:** For dynamic countdown functionality.
-# 🖼️ Screenshots
